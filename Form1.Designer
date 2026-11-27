@@ -1,0 +1,388 @@
+﻿using System.Xml.Linq;
+using static System.Net.Mime.MediaTypeNames;
+
+namespace Nomina_quincenal
+{
+    partial class Form1
+    {
+       
+        private System.ComponentModel.IContainer components = null;
+
+       
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+      
+        private void InitializeComponent()
+        {
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            rdbFijo = new RadioButton();
+            rdbTemporal = new RadioButton();
+            txtEmpleado = new TextBox();
+            label4 = new Label();
+            label5 = new Label();
+            cmbCargo = new ComboBox();
+            txtHoras = new TextBox();
+            chkTransporte = new CheckBox();
+            btnRegistrar = new Button();
+            label6 = new Label();
+            groupBox1 = new GroupBox();
+            groupBox2 = new GroupBox();
+            groupBox3 = new GroupBox();
+            lstNomina = new ListBox();
+            groupbox = new GroupBox();
+            lblNeto = new Label();
+            lblDeducciones = new Label();
+            lblBruto = new Label();
+            lblEmpleados = new Label();
+            label10 = new Label();
+            label9 = new Label();
+            label8 = new Label();
+            label7 = new Label();
+            btnResumen = new Button();
+            btnLimpiar = new Button();
+            btnSalir = new Button();
+            groupBox1.SuspendLayout();
+            groupBox2.SuspendLayout();
+            groupBox3.SuspendLayout();
+            groupbox.SuspendLayout();
+            SuspendLayout();
+           
+            label1.AutoSize = true;
+            label1.Location = new Point(106, 23);
+            label1.Name = "label1";
+            label1.Size = new Size(0, 31);
+            label1.TabIndex = 0;
+            
+            label2.AutoSize = true;
+            label2.Font = new System.Drawing.Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(12, 54);
+            label2.Name = "label2";
+            label2.Size = new Size(133, 38);
+            label2.TabIndex = 1;
+            label2.Text = "Nombre:";
+           
+            label3.AutoSize = true;
+            label3.Font = new System.Drawing.Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Location = new Point(12, 131);
+            label3.Name = "label3";
+            label3.Size = new Size(100, 28);
+            label3.TabIndex = 2;
+            label3.Text = "Contrato:";
+            
+            rdbFijo.AutoSize = true;
+            rdbFijo.Font = new System.Drawing.Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            rdbFijo.Location = new Point(118, 131);
+            rdbFijo.Name = "rdbFijo";
+            rdbFijo.Size = new Size(63, 29);
+            rdbFijo.TabIndex = 3;
+            rdbFijo.TabStop = true;
+            rdbFijo.Text = "Fijo";
+            rdbFijo.UseVisualStyleBackColor = true;
+           
+            rdbTemporal.AutoSize = true;
+            rdbTemporal.Font = new System.Drawing.Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            rdbTemporal.Location = new Point(191, 132);
+            rdbTemporal.Name = "rdbTemporal";
+            rdbTemporal.Size = new Size(112, 29);
+            rdbTemporal.TabIndex = 4;
+            rdbTemporal.TabStop = true;
+            rdbTemporal.Text = "Temporal";
+            rdbTemporal.UseVisualStyleBackColor = true;
+           
+            txtEmpleado.Location = new Point(138, 56);
+            txtEmpleado.Name = "txtEmpleado";
+            txtEmpleado.Size = new Size(280, 38);
+            txtEmpleado.TabIndex = 5;
+            
+            label4.AutoSize = true;
+            label4.Location = new Point(13, 16);
+            label4.Name = "label4";
+            label4.Size = new Size(0, 38);
+            label4.TabIndex = 6;
+            
+            label5.AutoSize = true;
+            label5.Location = new Point(6, 69);
+            label5.Name = "label5";
+            label5.Size = new Size(102, 38);
+            label5.TabIndex = 7;
+            label5.Text = "Cargo:";
+            
+
+            cmbCargo.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbCargo.FormattingEnabled = true;
+            cmbCargo.Location = new Point(106, 69);
+            cmbCargo.Name = "cmbCargo";
+            cmbCargo.Size = new Size(322, 45);
+            cmbCargo.TabIndex = 8;
+            
+
+            txtHoras.Location = new Point(13, 167);
+            txtHoras.Name = "txtHoras";
+            txtHoras.Size = new Size(249, 43);
+            txtHoras.TabIndex = 9;
+            
+
+            chkTransporte.AutoSize = true;
+            chkTransporte.Font = new System.Drawing.Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            chkTransporte.Location = new Point(13, 216);
+            chkTransporte.Name = "chkTransporte";
+            chkTransporte.Size = new Size(296, 29);
+            chkTransporte.TabIndex = 10;
+            chkTransporte.Text = "Recibe incentivo de transporte";
+            chkTransporte.UseVisualStyleBackColor = true;
+            
+
+            btnRegistrar.Font = new System.Drawing.Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRegistrar.Location = new Point(30, 262);
+            btnRegistrar.Name = "btnRegistrar";
+            btnRegistrar.Size = new Size(369, 41);
+            btnRegistrar.TabIndex = 11;
+            btnRegistrar.Text = "Registrar empleado";
+            btnRegistrar.UseVisualStyleBackColor = true;
+            btnRegistrar.Click += btnRegistrar_Click;
+            
+
+            label6.AutoSize = true;
+            label6.Font = new System.Drawing.Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.Location = new Point(13, 131);
+            label6.Name = "label6";
+            label6.Size = new Size(321, 28);
+            label6.TabIndex = 12;
+            label6.Text = "Horas trabajadas en la quincena:";
+            
+
+            groupBox1.Controls.Add(txtEmpleado);
+            groupBox1.Controls.Add(rdbTemporal);
+            groupBox1.Controls.Add(rdbFijo);
+            groupBox1.Controls.Add(label3);
+            groupBox1.Controls.Add(label2);
+            groupBox1.Controls.Add(label1);
+            groupBox1.Font = new System.Drawing.Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            groupBox1.ForeColor = Color.Black;
+            groupBox1.Location = new Point(63, 31);
+            groupBox1.Name = "groupBox1";
+            groupBox1.Size = new Size(440, 201);
+            groupBox1.TabIndex = 13;
+            groupBox1.TabStop = false;
+            groupBox1.Text = "Datos del empleado:";
+            
+
+            groupBox2.Controls.Add(label6);
+            groupBox2.Controls.Add(txtHoras);
+            groupBox2.Controls.Add(chkTransporte);
+            groupBox2.Controls.Add(btnRegistrar);
+            groupBox2.Controls.Add(cmbCargo);
+            groupBox2.Controls.Add(label5);
+            groupBox2.Controls.Add(label4);
+            groupBox2.Font = new System.Drawing.Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            groupBox2.ForeColor = Color.Black;
+            groupBox2.Location = new Point(63, 238);
+            groupBox2.Name = "groupBox2";
+            groupBox2.Size = new Size(440, 327);
+            groupBox2.TabIndex = 14;
+            groupBox2.TabStop = false;
+            groupBox2.Text = "Registro de pago";
+           
+
+            groupBox3.Controls.Add(lstNomina);
+            groupBox3.Font = new System.Drawing.Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            groupBox3.ForeColor = Color.Black;
+            groupBox3.Location = new Point(627, 31);
+            groupBox3.Name = "groupBox3";
+            groupBox3.Size = new Size(360, 181);
+            groupBox3.TabIndex = 15;
+            groupBox3.TabStop = false;
+            groupBox3.Text = "Nómina registrada";
+            
+
+            lstNomina.Font = new System.Drawing.Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lstNomina.FormattingEnabled = true;
+            lstNomina.Location = new Point(15, 54);
+            lstNomina.Name = "lstNomina";
+            lstNomina.Size = new Size(328, 96);
+            lstNomina.TabIndex = 0;
+           
+
+            groupbox.Controls.Add(lblNeto);
+            groupbox.Controls.Add(lblDeducciones);
+            groupbox.Controls.Add(lblBruto);
+            groupbox.Controls.Add(lblEmpleados);
+            groupbox.Controls.Add(label10);
+            groupbox.Controls.Add(label9);
+            groupbox.Controls.Add(label8);
+            groupbox.Controls.Add(label7);
+            groupbox.Font = new System.Drawing.Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            groupbox.ForeColor = Color.Black;
+            groupbox.Location = new Point(623, 262);
+            groupbox.Name = "groupbox";
+            groupbox.Size = new Size(371, 234);
+            groupbox.TabIndex = 16;
+            groupbox.TabStop = false;
+            groupbox.Text = "Resumen";
+            
+
+            lblNeto.AutoSize = true;
+            lblNeto.Font = new System.Drawing.Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblNeto.Location = new Point(163, 195);
+            lblNeto.Name = "lblNeto";
+            lblNeto.Size = new Size(84, 23);
+            lblNeto.TabIndex = 7;
+            lblNeto.Text = "RD$ 0.00";
+            lblNeto.Click += lblNeto_Click;
+            
+
+            lblDeducciones.AutoSize = true;
+            lblDeducciones.Font = new System.Drawing.Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblDeducciones.Location = new Point(229, 158);
+            lblDeducciones.Name = "lblDeducciones";
+            lblDeducciones.Size = new Size(84, 23);
+            lblDeducciones.TabIndex = 6;
+            lblDeducciones.Text = "RD$ 0.00";
+            
+
+            lblBruto.AutoSize = true;
+            lblBruto.Font = new System.Drawing.Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblBruto.Location = new Point(187, 112);
+            lblBruto.Name = "lblBruto";
+            lblBruto.Size = new Size(84, 23);
+            lblBruto.TabIndex = 5;
+            lblBruto.Text = "RD$ 0.00";
+            
+            lblEmpleados.AutoSize = true;
+            lblEmpleados.Location = new Point(214, 55);
+            lblEmpleados.Name = "lblEmpleados";
+            lblEmpleados.Size = new Size(33, 38);
+            lblEmpleados.TabIndex = 4;
+            lblEmpleados.Text = "0";
+            lblEmpleados.Click += lblEmpleados_Click;
+           
+
+            label10.AutoSize = true;
+            label10.Location = new Point(11, 183);
+            label10.Name = "label10";
+            label10.Size = new Size(157, 38);
+            label10.TabIndex = 3;
+            label10.Text = "Total neto:";
+           
+
+            label9.AutoSize = true;
+            label9.Font = new System.Drawing.Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.Location = new Point(11, 151);
+            label9.Name = "label9";
+            label9.Size = new Size(212, 31);
+            label9.TabIndex = 2;
+            label9.Text = "Total deducciones:";
+           
+
+            label8.AutoSize = true;
+            label8.Location = new Point(11, 100);
+            label8.Name = "label8";
+            label8.Size = new Size(170, 38);
+            label8.TabIndex = 1;
+            label8.Text = "Total bruto:";
+            
+
+            label7.AutoSize = true;
+            label7.Font = new System.Drawing.Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label7.Location = new Point(11, 67);
+            label7.Name = "label7";
+            label7.Size = new Size(197, 23);
+            label7.TabIndex = 0;
+            label7.Text = "Empleados registrados:";
+          
+
+            btnResumen.Location = new Point(37, 619);
+            btnResumen.Name = "btnResumen";
+            btnResumen.Size = new Size(329, 52);
+            btnResumen.TabIndex = 17;
+            btnResumen.Text = "Mostrar resumen";
+            btnResumen.UseVisualStyleBackColor = true;
+            btnResumen.Click += btnResumen_Click;
+            
+
+            btnLimpiar.Location = new Point(411, 619);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(284, 54);
+            btnLimpiar.TabIndex = 18;
+            btnLimpiar.Text = "Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = true;
+            btnLimpiar.Click += btnLimpiar_Click;
+            
+
+            btnSalir.Location = new Point(734, 619);
+            btnSalir.Name = "btnSalir";
+            btnSalir.Size = new Size(281, 56);
+            btnSalir.TabIndex = 19;
+            btnSalir.Text = "Salir";
+            btnSalir.UseVisualStyleBackColor = true;
+            btnSalir.Click += btnSalir_Click;
+           
+
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Silver;
+            ClientSize = new Size(1050, 774);
+            Controls.Add(btnSalir);
+            Controls.Add(btnLimpiar);
+            Controls.Add(btnResumen);
+            Controls.Add(groupbox);
+            Controls.Add(groupBox3);
+            Controls.Add(groupBox2);
+            Controls.Add(groupBox1);
+            Name = "Form1";
+            Text = "Nómina Quincenal";
+            Load += Form1_Load;
+            groupBox1.ResumeLayout(false);
+            groupBox1.PerformLayout();
+            groupBox2.ResumeLayout(false);
+            groupBox2.PerformLayout();
+            groupBox3.ResumeLayout(false);
+            groupbox.ResumeLayout(false);
+            groupbox.PerformLayout();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.RadioButton rdbFijo;
+        private System.Windows.Forms.RadioButton rdbTemporal;
+        private System.Windows.Forms.TextBox txtEmpleado;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.ComboBox cmbCargo;
+        private System.Windows.Forms.TextBox txtHoras;
+        private System.Windows.Forms.CheckBox chkTransporte;
+        private System.Windows.Forms.Button btnRegistrar;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.GroupBox groupBox3;
+        private System.Windows.Forms.ListBox lstNomina;
+        private System.Windows.Forms.GroupBox groupbox;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label lblEmpleados;
+        private System.Windows.Forms.Label lblBruto;
+        private System.Windows.Forms.Label lblDeducciones;
+        private System.Windows.Forms.Label lblNeto;
+        private System.Windows.Forms.Button btnResumen;
+        private System.Windows.Forms.Button btnLimpiar;
+        private System.Windows.Forms.Button btnSalir;
+    }
+}
